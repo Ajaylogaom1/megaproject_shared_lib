@@ -3,7 +3,7 @@ def call(String Project, String ImageTag, String dockerhubuser){
     
         sh '''
             echo "$dockerhubpass" | docker login \
-            -u "$dockerUsername" \
+            -u "$dockerhubuser" \
             --password-stdin
         '''
 
